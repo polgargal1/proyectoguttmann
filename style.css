@@ -1,0 +1,544 @@
+:root {
+    --primary-blue: #0055c4;
+    --light-gray: #e0e0e0;
+    --dark-overlay: rgba(0, 0, 0, 0.6);
+    --card-header: #003666;
+    --card-bg: #ffffff;
+    --text-dark: #333333;
+    --btn-gray: #d9d9d9;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-dark);
+}
+
+/* Auth Pages (Login/Register) */
+.auth-body {
+    background-size: cover;
+
+
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-overlay {
+    background: var(--dark-overlay);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.auth-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+
+.logo-large {
+    width: 250px;
+    margin-bottom: 30px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-input {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 14px 20px;
+    font-size: 1rem;
+    width: 100%;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.auth-input:focus {
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(65, 144, 227, 0.3);
+}
+
+
+.auth-btn-main {
+    background: #4190e3;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(65, 144, 227, 0.3);
+}
+
+.auth-btn-main:hover {
+    background: #357abd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(65, 144, 227, 0.4);
+}
+
+
+.auth-options {
+    color: white;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+
+
+/* Dashboard Pages */
+.header {
+    background: white;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo-small {
+    height: 60px;
+}
+
+.search-container {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 40px;
+    position: relative;
+}
+
+.search-bar {
+    width: 100%;
+    background: var(--btn-gray);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px 10px 40px;
+    font-size: 1rem;
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.logout-btn {
+    background: var(--btn-gray);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Banner */
+.banner {
+    background: var(--btn-gray);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.filter-chip {
+    padding: 8px 25px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s, color 0.3s;
+}
+
+.filter-chip.active {
+    background: #80b3ff;
+    border-color: var(--primary-blue);
+    color: var(--text-dark);
+}
+
+/* Grid */
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 0 40px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.game-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.game-header {
+    background: var(--card-header);
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-info {
+    padding: 20px;
+    text-align: center;
+    background: white;
+    flex: 1;
+}
+
+.game-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.game-tag {
+    background: var(--btn-gray);
+    padding: 3px 15px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.play-btn {
+    background: var(--primary-blue);
+    color: white;
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.play-btn:hover {
+    opacity: 0.9;
+}
+
+/* Tutorial Page */
+.back-btn {
+    background: var(--btn-gray);
+    padding: 10px 40px;
+    border-radius: 0 20px 20px 0;
+    border: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    position: fixed;
+    bottom: 30px;
+    left: 0;
+}
+
+.tutorial-content {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.video-container {
+    background: var(--card-header);
+    max-width: 400px;
+    margin: 30px auto;
+    border-radius: 15px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.play-large {
+    width: 80px;
+    height: 80px;
+    background: red;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+}
+
+.play-now-btn {
+    background: var(--primary-blue);
+    color: white;
+    padding: 15px 60px;
+    border-radius: 15px;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* CRM Specific Styles */
+.crm-body {
+    background: white;
+}
+
+.sidebar {
+    width: 280px;
+    background: #003666;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px 0;
+    color: white;
+    z-index: 10;
+}
+
+.sidebar-logo {
+    padding: 0 30px 40px;
+}
+
+.sidebar-logo img {
+    width: 100%;
+}
+
+.nav-item {
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    transition: background 0.3s;
+}
+
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.active {
+    background: rgba(255, 255, 255, 0.3);
+    font-weight: bold;
+}
+
+.crm-main {
+    margin-left: 280px;
+}
+
+.crm-header {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border-bottom: 1px solid #ddd;
+    gap: 40px;
+}
+
+.crm-content {
+    padding: 40px;
+}
+
+.crm-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.summary-cards {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.summary-card {
+    background: var(--btn-gray);
+    flex: 1;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.summary-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.summary-card .value {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.chart-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.chart-card {
+    background: var(--btn-gray);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+.chart-card h4 {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.chart-placeholder {
+    height: 150px;
+    background: white;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.chart-bar {
+    width: 20%;
+    background: #4db3ff;
+    border-radius: 3px 3px 0 0;
+}
+
+.chart-status {
+    color: green;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Management Tables */
+.mgmt-container {
+    background: white;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.mgmt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.btn-blue-pill {
+    background: var(--primary-blue);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.mgmt-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.mgmt-table th {
+    background: var(--btn-gray);
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #333;
+}
+
+.mgmt-table td {
+    padding: 12px;
+    border: 1px solid #333;
+}
+
+.status-label {
+    background: #00ff00;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}

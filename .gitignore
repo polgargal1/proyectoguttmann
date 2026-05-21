@@ -1,0 +1,23 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Archivos de entorno
+.env
+
+# Node
+node_modules/
+
+# PHP composer
+vendor/
+
+# Otros
+npm-debug.log*
+.sass-cache/
